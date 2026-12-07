@@ -1,0 +1,379 @@
+{
+ "updated": "2026-12-07T03:57:00+03:00",
+ "stores": [
+  "جرير",
+  "إكسترا"
+ ],
+ "unavailable": [
+  {
+   "store": "نون",
+   "reason": "يمنع القراءة الآلية (Access Denied)"
+  },
+  {
+   "store": "أمازون السعودية",
+   "reason": "غير متاح حالياً في أداة القراءة"
+  }
+ ],
+ "items": [
+  {
+   "id": "m12",
+   "brand": "Apple",
+   "model": "Apple iPhone 15",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 3279,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-15-smartphones-623504.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 3279,
+     "was": 3799,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-15-5g-6-1-inch-128gb-blue/p/100345646",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m13",
+   "brand": "Apple",
+   "model": "Apple iPhone 16",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 3799,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-16-smartphones-642516.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 3749,
+     "was": 3799,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-5g-6-1-inch-128gb-pink/p/100373236",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m14",
+   "brand": "Apple",
+   "model": "Apple iPhone 16 Plus",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 3599,
+     "was": 4199,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-16-plus-smartphones-642532.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 4149,
+     "was": 4199,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-plus-5g-6-7-inch-128gb-black/p/100373340",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m15",
+   "brand": "Apple",
+   "model": "Apple iPhone 17",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 3999,
+     "was": 4299,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-17-smartphones-666789.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 3999,
+     "was": 4299,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-lavender/p/100460146",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m16",
+   "brand": "Apple",
+   "model": "Apple iPhone 17 Pro",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 4499,
+     "was": 5199,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-17-pro-smartphones-666717.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 4499,
+     "was": 5199,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-256gb-cosmic-orange/p/100460371",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m17",
+   "brand": "Apple",
+   "model": "Apple iPhone 17 Pro Max",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 4999,
+     "was": 5699,
+     "url": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666718.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 5249,
+     "was": 5699,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-256gb-deep-blue/p/100462499",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m0",
+   "brand": "Honor",
+   "model": "Honor 600",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 1899,
+     "was": 1999,
+     "url": "https://www.jarir.com/sa-en/honor-600-smartphones-679749.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 1999,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-600-5g-8-256-gb-golden-white/p/100511539",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m3",
+   "brand": "Honor",
+   "model": "Honor 600 Lite",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 1299,
+     "was": 1399,
+     "url": "https://www.jarir.com/sa-en/honor-600-lite-smartphones-679262.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 1299,
+     "was": 1399,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-600-lite-5g-256-gb-sprout-green/p/100508914",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m2",
+   "brand": "Honor",
+   "model": "Honor 600 Pro",
+   "storage": 512,
+   "stores": {
+    "جرير": {
+     "price": 2999,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/honor-600-pro-smartphones-679752.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 2999,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-600-pro-5g-512-gb-orange/p/100511542",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m1",
+   "brand": "Honor",
+   "model": "Honor X7e 4G",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 849,
+     "was": 949,
+     "url": "https://www.jarir.com/sa-en/honor-x7e-4g-smartphones-683132.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 849,
+     "was": 949,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-x7e-4g-256-gb-sunrise-orange/p/100520494",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m4",
+   "brand": "Samsung",
+   "model": "Samsung Galaxy A36 5G",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 1199,
+     "was": 1249,
+     "url": "https://www.jarir.com/sa-en/samsung-galaxy-a36-5g-smartphones-654446.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 1219,
+     "was": 1249,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-a36-5g-128gb-8gb-ram-awesome-lime/p/100396736",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m11",
+   "brand": "Samsung",
+   "model": "Samsung Galaxy S25 FE 5G",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 1999,
+     "was": 2849,
+     "url": "https://www.jarir.com/sa-en/samsung-galaxy-s25-fe-5g-smartphones-666196.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 2299,
+     "was": 2849,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-s25-fe-5g-256-gb-jetblack/p/100474891",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m9",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi 17 4G",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 729,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-17-4g-smartphones-687636.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 599,
+     "was": 729,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-17-4g-128-gb-black/p/100528583",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m10",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi A7 Pro",
+   "storage": 64,
+   "stores": {
+    "جرير": {
+     "price": 499,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-a7-pro-smartphones-677822.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 519,
+     "was": 639,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-64-gb-black/p/100511877",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m8",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi A7 Pro",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 689,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-a5-smartphones-677795.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 519,
+     "was": 689,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-128-gb-black/p/100511876",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m5",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi Note 15 5G",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 1299,
+     "was": null,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-note-15-5g-smartphones-671267.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 999,
+     "was": 1099,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-5g-256-gb-glacier-blue/p/100492762",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m7",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi Note 15 Pro 5G",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 1249,
+     "was": 1499,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-note-15-pro-5g-smartphones-671262.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 1249,
+     "was": 1499,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m6",
+   "brand": "Xiaomi",
+   "model": "Xiaomi Redmi Note 15 Pro+ 5G",
+   "storage": 512,
+   "stores": {
+    "جرير": {
+     "price": 1649,
+     "was": 1819,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-note-15-pro-5g-smartphones-671258.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 1819,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-plus-5g-512-gb-glacier-blue/p/100492758",
+     "prev": null
+    }
+   }
+  }
+ ]
+}
