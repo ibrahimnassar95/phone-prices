@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:40:30+03:00",
+ "updated": "2026-12-07T18:41:02+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -70,7 +70,7 @@
     "إكسترا": {
      "price": 3549,
      "was": 4199,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-plus-5g-6-7-inch-128gb-white/p/100373342",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-plus-5g-6-7-inch-128gb-teal/p/100383627",
      "prev": 4149
     }
    }
@@ -128,10 +128,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 5249,
+     "price": 4999,
      "was": 5699,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-256gb-deep-blue/p/100462499",
-     "prev": null
+     "prev": 5249
     }
    }
   },
@@ -148,10 +148,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 1999,
-     "was": null,
+     "price": 1799,
+     "was": 1999,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-600-5g-8-256-gb-golden-white/p/100511539",
-     "prev": null
+     "prev": 1999
     }
    }
   },
@@ -188,10 +188,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 2999,
-     "was": null,
+     "price": 2799,
+     "was": 2999,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-600-pro-5g-512-gb-orange/p/100511542",
-     "prev": null
+     "prev": 2999
     }
    }
   },
@@ -228,10 +228,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 1219,
+     "price": 1199,
      "was": 1249,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-a36-5g-128gb-8gb-ram-awesome-lime/p/100396736",
-     "prev": null
+     "prev": 1219
     }
    }
   },
