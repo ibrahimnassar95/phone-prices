@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:40:34+03:00",
+ "updated": "2026-12-09T00:41:37+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -68,10 +68,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 3549,
+     "price": 3599,
      "was": 4199,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-plus-5g-6-7-inch-128gb-teal/p/100383627",
-     "prev": 4149
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-plus-5g-6-7-inch-128gb-pink/p/100373345",
+     "prev": 3549
     }
    }
   },
@@ -288,10 +288,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 519,
+     "price": 499,
      "was": 639,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-64-gb-black/p/100511877",
-     "prev": null
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-64-gb-mist-blue/p/100511879",
+     "prev": 519
     }
    }
   },
@@ -350,7 +350,7 @@
     "إكسترا": {
      "price": 1249,
      "was": 1499,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-titanium/p/100492756",
      "prev": null
     }
    }
