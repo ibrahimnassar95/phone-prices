@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:40:26+03:00",
+ "updated": "2026-12-08T06:41:33+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -104,7 +104,7 @@
     "جرير": {
      "price": 4499,
      "was": 5199,
-     "url": "https://www.jarir.com/sa-en/apple-iphone-17-pro-smartphones-666717.html",
+     "url": "https://www.jarir.com/sa-en/apple-iphone-16-pro-smartphones-666722.html",
      "prev": null
     },
     "إكسترا": {
@@ -124,7 +124,7 @@
     "جرير": {
      "price": 4999,
      "was": 5699,
-     "url": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666718.html",
+     "url": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666736.html",
      "prev": null
     },
     "إكسترا": {
@@ -182,10 +182,10 @@
    "storage": 512,
    "stores": {
     "جرير": {
-     "price": 2999,
-     "was": null,
+     "price": 2799,
+     "was": 2999,
      "url": "https://www.jarir.com/sa-en/honor-600-pro-smartphones-679752.html",
-     "prev": null
+     "prev": 2999
     },
     "إكسترا": {
      "price": 2799,
@@ -224,7 +224,7 @@
     "جرير": {
      "price": 1199,
      "was": 1249,
-     "url": "https://www.jarir.com/sa-en/samsung-galaxy-a36-5g-smartphones-654446.html",
+     "url": "https://www.jarir.com/sa-en/samsung-galaxy-a36-5g-smartphones-654447.html",
      "prev": null
     },
     "إكسترا": {
@@ -350,7 +350,7 @@
     "إكسترا": {
      "price": 1249,
      "was": 1499,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-titanium/p/100492756",
      "prev": null
     }
    }
