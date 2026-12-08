@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:41:33+03:00",
+ "updated": "2026-12-08T12:41:27+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -350,7 +350,7 @@
     "إكسترا": {
      "price": 1249,
      "was": 1499,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-titanium/p/100492756",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
      "prev": null
     }
    }
@@ -371,6 +371,26 @@
      "price": 1819,
      "was": null,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-plus-5g-512-gb-glacier-blue/p/100492758",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m18",
+   "brand": "Honor",
+   "model": "Honor X7e 4G",
+   "storage": 128,
+   "stores": {
+    "جرير": {
+     "price": 749,
+     "was": 849,
+     "url": "https://www.jarir.com/sa-en/honor-x7e-4g-smartphones-683088.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 749,
+     "was": 849,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-x7e-4g-128-gb-sunrise-orange/p/100520492",
      "prev": null
     }
    }
