@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:40:24+03:00",
+ "updated": "2026-12-09T12:40:44+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -64,7 +64,7 @@
     "جرير": {
      "price": 3599,
      "was": 4199,
-     "url": "https://www.jarir.com/sa-en/apple-iphone-16-plus-smartphones-642532.html",
+     "url": "https://www.jarir.com/sa-en/apple-iphone-16-plus-smartphones-642526.html",
      "prev": null
     },
     "إكسترا": {
@@ -90,7 +90,7 @@
     "إكسترا": {
      "price": 3999,
      "was": 4299,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-lavender/p/100460146",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-sage/p/100460144",
      "prev": null
     }
    }
