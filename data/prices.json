@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:41:13+03:00",
+ "updated": "2026-12-10T06:40:51+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -262,16 +262,16 @@
    "storage": 128,
    "stores": {
     "جرير": {
-     "price": 729,
-     "was": null,
-     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-17-4g-smartphones-687636.html",
-     "prev": null
+     "price": 679,
+     "was": 729,
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-17-4g-smartphones-687640.html",
+     "prev": 729
     },
     "إكسترا": {
-     "price": 599,
-     "was": 729,
+     "price": 729,
+     "was": null,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-17-4g-128-gb-black/p/100528583",
-     "prev": null
+     "prev": 599
     }
    }
   },
@@ -288,10 +288,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 499,
-     "was": 639,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-64-gb-mist-blue/p/100511879",
-     "prev": 519
+     "price": 639,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-64-gb-black/p/100511877",
+     "prev": 499
     }
    }
   },
@@ -308,10 +308,10 @@
      "prev": null
     },
     "إكسترا": {
-     "price": 519,
-     "was": 689,
+     "price": 689,
+     "was": null,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-a7-pro-4g-128-gb-black/p/100511876",
-     "prev": null
+     "prev": 519
     }
    }
   },
