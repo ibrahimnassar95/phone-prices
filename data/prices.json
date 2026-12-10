@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:40:52+03:00",
+ "updated": "2026-12-11T00:41:06+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -348,10 +348,10 @@
      "prev": 1249
     },
     "إكسترا": {
-     "price": 1249,
+     "price": 1299,
      "was": 1499,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
-     "prev": null
+     "prev": 1249
     }
    }
   },
