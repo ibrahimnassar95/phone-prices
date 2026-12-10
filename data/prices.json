@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:40:51+03:00",
+ "updated": "2026-12-10T18:40:52+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -350,7 +350,7 @@
     "إكسترا": {
      "price": 1249,
      "was": 1499,
-     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-titanium/p/100492756",
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-note-15-pro-5g-256-gb-glacier-blue/p/100492753",
      "prev": null
     }
    }
@@ -391,6 +391,26 @@
      "price": 749,
      "was": 849,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/honor-x7e-4g-128-gb-sunrise-orange/p/100520492",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m19",
+   "brand": "Samsung",
+   "model": "Samsung Galaxy A16 5G",
+   "storage": 256,
+   "stores": {
+    "جرير": {
+     "price": 879,
+     "was": 919,
+     "url": "https://www.jarir.com/sa-en/samsung-galaxy-a16-5g-smartphones-644929.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 919,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-a16-5g-256-gb-light-green/p/100387120",
      "prev": null
     }
    }
