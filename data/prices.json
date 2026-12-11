@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:41:07+03:00",
+ "updated": "2026-12-11T12:42:27+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -264,7 +264,7 @@
     "جرير": {
      "price": 679,
      "was": 729,
-     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-17-4g-smartphones-687640.html",
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-17-4g-smartphones-687638.html",
      "prev": 729
     },
     "إكسترا": {
@@ -411,6 +411,26 @@
      "price": 919,
      "was": null,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-a16-5g-256-gb-light-green/p/100387120",
+     "prev": null
+    }
+   }
+  },
+  {
+   "id": "m20",
+   "brand": "Xiaomi",
+   "model": "Xiaomi 17T",
+   "storage": 512,
+   "stores": {
+    "جرير": {
+     "price": 2349,
+     "was": 2599,
+     "url": "https://www.jarir.com/sa-en/xiaomi-17t-smartphones-682376.html",
+     "prev": null
+    },
+    "إكسترا": {
+     "price": 2599,
+     "was": null,
+     "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-17t-5g-512-gb-opal-white/p/100520001",
      "prev": null
     }
    }
