@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:41:06+03:00",
+ "updated": "2026-12-11T06:41:07+03:00",
  "stores": [
   "جرير",
   "إكسترا"
@@ -24,7 +24,7 @@
     "جرير": {
      "price": 3279,
      "was": null,
-     "url": "https://www.jarir.com/sa-en/apple-iphone-15-smartphones-623504.html",
+     "url": "https://www.jarir.com/sa-en/apple-iphone-15-smartphones-623512.html",
      "prev": null
     },
     "إكسترا": {
@@ -84,7 +84,7 @@
     "جرير": {
      "price": 4299,
      "was": null,
-     "url": "https://www.jarir.com/sa-en/apple-iphone-17-smartphones-666789.html",
+     "url": "https://www.jarir.com/sa-en/apple-iphone-17-smartphones-666784.html",
      "prev": 3999
     },
     "إكسترا": {
@@ -268,10 +268,10 @@
      "prev": 729
     },
     "إكسترا": {
-     "price": 729,
-     "was": null,
+     "price": 679,
+     "was": 729,
      "url": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/xiaomi-redmi-17-4g-128-gb-black/p/100528583",
-     "prev": 599
+     "prev": 729
     }
    }
   },
@@ -344,7 +344,7 @@
     "جرير": {
      "price": 1299,
      "was": 1499,
-     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-note-15-pro-5g-smartphones-671259.html",
+     "url": "https://www.jarir.com/sa-en/xiaomi-redmi-note-15-pro-5g-smartphones-671261.html",
      "prev": 1249
     },
     "إكسترا": {
